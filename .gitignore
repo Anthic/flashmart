@@ -1,4 +1,3 @@
-.env
 node_modules/
 dist/
 coverage/
@@ -6,3 +5,4 @@ coverage/
 *.log
 .agent
 *.tsbuildinfo
+config.bat
