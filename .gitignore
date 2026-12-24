@@ -5,5 +5,4 @@ coverage/
 *.log
 .agent
 *.tsbuildinfo
-config.bat
 
